@@ -90,6 +90,8 @@ This glossary holds 44 terms. Each one links to its full page on MSP Outpost, wi
 - **[RPO (Recovery Point Objective)](https://mspoutpost.com/glossary/rpo)**: The most data, measured in time, the business can afford to lose in a failure. An RPO of four hours means backups must run at least every four hours.
 - **[RTO (Recovery Time Objective)](https://mspoutpost.com/glossary/rto)**: The longest a system can be down after a failure before the outage becomes unacceptable to the business. It sets how fast a restore has to be.
 
+**Worked example.** [Measure RPO and RTO in a client restore test](examples/rpo-vs-rto.md). Use a transaction log and an order-desk timeline to decide which target passed and who owns the follow-up.
+
 ## S
 
 - **[SLA (Service Level Agreement)](https://mspoutpost.com/glossary/sla)**: A service level agreement is the part of a contract that states what response and resolution a client is entitled to, usually by severity, and what happens when you miss it.
